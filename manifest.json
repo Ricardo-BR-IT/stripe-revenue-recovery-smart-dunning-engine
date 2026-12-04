@@ -1,0 +1,28 @@
+{
+  "slug": "stripe-revenue-recovery-smart-dunning-engine",
+  "name": "Stripe Revenue Recovery & Smart Dunning Engine",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • Automated Failed Payment & Churn Prevention",
+  "pitch_summary": "Automates intelligent retry windows based on real-time decline codes (e.g., do_not_honor vs insufficient_funds) and dynamically schedules localized fallback payment methods to minimize involuntary churn.",
+  "price_display": "$99/mo + 0.5% of recovered volume",
+  "actions": [
+    "analyze_decline_codes",
+    "schedule_smart_retry",
+    "trigger_fallback_collection"
+  ],
+  "sample_payload": {
+    "charge_id": "ch_3Mv1a2LkdJ3W",
+    "customer_id": "cus_N7x4K9mPq2",
+    "amount": 4900,
+    "currency": "usd",
+    "decline_code": "insufficient_funds",
+    "attempt_count": 2,
+    "allow_fallback": true
+  },
+  "scopes": [
+    "read_write_charges",
+    "read_write_customers",
+    "read_write_subscriptions"
+  ],
+  "payment_url": "https://buy.stripe.com/28E6oJfIBaOm7Kc8ob9MY3j"
+}
